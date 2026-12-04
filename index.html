@@ -45,7 +45,7 @@ h2{font:700 36px/1.1 "Barlow Condensed",sans-serif;margin:0 0 8px;color:var(--se
 .facts{display:grid;gap:12px}
 .fact{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
 .fact b{display:block;font:700 26px "Barlow Condensed",sans-serif;color:var(--sea)}
-.fact span{font-size:14px;color:var(--mute)}
+.fact>span{font-size:14px;color:var(--mute)}
 .proj{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center;padding:36px 0;border-top:1px solid var(--line)}
 .proj:first-of-type{border-top:0}
 .proj.rev .pimg{order:2}
@@ -109,6 +109,15 @@ footer{position:relative}
 @media(max-width:860px){.hero .grid{grid-template-columns:1fr}.photo{order:-1;width:min(260px,70vw)}.photo .badge{left:-10px}}
 .seek{display:inline-flex;align-items:center;gap:8px;background:rgba(230,210,154,.15);border:1px solid rgba(230,210,154,.55);color:var(--sand);border-radius:999px;padding:6px 14px;font:600 14px Inter,sans-serif;margin:0 0 16px}
 .seek .dot{width:8px;height:8px;border-radius:50%;background:#3fbf7f;box-shadow:0 0 0 4px rgba(63,191,127,.25)}
+.ints{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.int{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;border-top:4px solid var(--sea2)}
+.int .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:#e3f1f2;color:var(--sea2);margin-bottom:10px}
+.int h3{font:700 21px/1.15 "Barlow Condensed",sans-serif;margin:0 0 6px;color:var(--ink)}
+.int p{margin:0;font-size:15px;color:var(--mute)}
+@media(max-width:960px){.ints{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.ints{grid-template-columns:1fr}}
+.waves .w1 path{fill:var(--bg)}
+nav{background:color-mix(in srgb,var(--bg) 94%,transparent)}
 </style>
 </head>
 <body>
@@ -116,6 +125,7 @@ footer{position:relative}
 <nav><div class="wrap">
   <a class="brand" href="#top">Laura Restrepo</a>
   <a class="l" href="#projects"><span data-lang-en>Projects</span><span data-lang-es>Proyectos</span></a>
+  <a class="l" href="#interests"><span data-lang-en>Interests</span><span data-lang-es>Intereses</span></a>
   <a class="l" href="#contact"><span data-lang-en>Contact</span><span data-lang-es>Contacto</span></a>
   <div class="lang" role="group" aria-label="Language / Idioma">
     <button type="button" id="b-en" class="on" aria-pressed="true">EN</button>
@@ -172,7 +182,7 @@ footer{position:relative}
     <div class="pimg"><img src="img/chlorine.jpg" alt="Chlorine tank simulator showing two tank zones, pump and live readouts" loading="lazy"></div>
     <div>
       <p class="pnum">01</p><p class="kicker"><span data-lang-en>Drinking-water treatment</span><span data-lang-es>Potabilización del agua</span></p>
-      <h3><span data-lang-en>Flow-adaptive chlorine dosing in a contact tank</span><span data-lang-es>Dosificación de cloro adaptativa al caudal en un tanque de contacto</span></h3>
+      <h3><span data-lang-en>Flow-Adaptive Chlorine Dosing in a Contact Tank</span><span data-lang-es>Dosificación de cloro adaptativa al caudal en un tanque de contacto</span></h3>
       <p class="meta"><span data-lang-en>Lead author and simulation developer · 4-person team · Differential Equations, CUC · 2026</span><span data-lang-es>Autora de correspondencia y desarrolladora de la simulación · equipo de cuatro integrantes · Ecuaciones Diferenciales, CUC · 2026</span></p>
       <p data-lang-en>Residual chlorine drifts out of the safe range when raw-water flow changes and the dosing pump runs at a fixed rate. I modeled a 1.0 m³/s module of a Triple A plant in Barranquilla with a two-zone mass balance, solved analytically and with fourth-order Runge-Kutta, and compared a fixed pump with flow-based feed-forward + PI control.</p>
       <p data-lang-es>Cuando el caudal de agua cruda varía y la bomba dosificadora opera a tasa fija, el cloro residual sale del rango seguro. Se modeló un módulo de 1,0 m³/s de una planta de Triple A en Barranquilla mediante un balance de masa de dos zonas, resuelto analíticamente y por el método de Runge-Kutta de cuarto orden, y se comparó la operación con bomba fija frente a un control anticipativo por caudal con corrección PI.</p>
@@ -195,7 +205,7 @@ footer{position:relative}
     <div class="pimg fig"><img src="img/airbaq.jpg" alt="Bar chart of the probability of exceeding the WHO PM2.5 guideline by station, temperature, dispersion, rain, wind season and day type" loading="lazy"></div>
     <div>
       <p class="pnum">02</p><p class="kicker"><span data-lang-en>Air quality</span><span data-lang-es>Calidad del aire</span></p>
-      <h3><span data-lang-en>AIR-BAQ: PM2.5 exposure risk in Barranquilla</span><span data-lang-es>AIR-BAQ: riesgo de exposición a PM2.5 en Barranquilla</span></h3>
+      <h3><span data-lang-en>AIR-BAQ: PM2.5 Exposure Risk in Barranquilla</span><span data-lang-es>AIR-BAQ: riesgo de exposición a PM2.5 en Barranquilla</span></h3>
       <p class="meta"><span data-lang-en>Author and developer · Algorithms &amp; Programming, CUC · 2026</span><span data-lang-es>Autora y desarrolladora · Algoritmo y Programación, CUC · 2026</span></p>
       <p data-lang-en>An open, rule-based Python tool that combines daily PM2.5 from three public monitoring stations (SISAIRE–IDEAM) with ERA5 reanalysis weather to classify each day by air quality index, dispersion conditions and exposure risk, and to recommend dust-control measures for construction sites.</p>
       <p data-lang-es>Herramienta de código abierto en Python, basada en reglas, que integra el PM2.5 diario de tres estaciones públicas de monitoreo (SISAIRE–IDEAM) con datos meteorológicos del reanálisis ERA5 para clasificar cada día según el índice de calidad del aire, las condiciones de dispersión y el nivel de riesgo de exposición, y formular recomendaciones de control de material particulado en obras de construcción.</p>
@@ -217,7 +227,7 @@ footer{position:relative}
     <div class="pimg"><img src="img/coast.jpg" alt="Schematic map of the Atlántico coast in 2024 showing land lost since 1880, groins, the Puerto Velero spit and the longshore current" loading="lazy"></div>
     <div>
       <p class="pnum">03</p><p class="kicker"><span data-lang-en>Coastal erosion · GIS</span><span data-lang-es>Dinámica costera · SIG</span></p>
-      <h3><span data-lang-en>Erosion, accretion and extreme events on the Puerto Colombia coast</span><span data-lang-es>Erosión, acreción y eventos extremos en el frente costero de Puerto Colombia</span></h3>
+      <h3><span data-lang-en>Erosion, Accretion and Extreme Events on the Puerto Colombia Coast</span><span data-lang-es>Erosión, acreción y eventos extremos en el frente costero de Puerto Colombia</span></h3>
       <p class="meta"><span data-lang-en>Corresponding author and simulation developer · 5-person team · Cartography &amp; GIS, CUC · 2026</span><span data-lang-es>Autora de correspondencia y desarrolladora de la simulación · equipo de cinco integrantes · Cartografía y SIG, CUC · 2026</span></p>
       <p data-lang-en>Since the Bocas de Ceniza jetties cut off the Magdalena River's sand, the coast west of Barranquilla has been redistributing sand: the north erodes and the Puerto Velero spit grows. Our team combined 8 studies, INVEMAR erosion data and historical imagery in an ArcGIS StoryMap, and I built an interactive simulation that redraws the shoreline from 1880 to 2050.</p>
       <p data-lang-es>Desde la construcción de los tajamares de Bocas de Ceniza, que interrumpieron el aporte de sedimentos del río Magdalena, la costa al occidente de Barranquilla redistribuye su arena: el sector norte se erosiona mientras la espiga de Puerto Velero avanza. El equipo integró ocho estudios científicos, datos de erosión del INVEMAR e imágenes históricas en un StoryMap de ArcGIS, y desarrollé una simulación interactiva que reconstruye la línea de costa entre 1880 y 2050.</p>
@@ -238,8 +248,19 @@ footer{position:relative}
   </article>
 </div></section>
 
-<section id="skills"><div class="wrap">
-  <p class="sec-k">03</p><h2><span data-lang-en>Skills</span><span data-lang-es>Habilidades</span></h2>
+<section id="interests"><div class="wrap">
+  <p class="sec-k">03</p><h2><span data-lang-en>Internship interests</span><span data-lang-es>Intereses de práctica profesional</span></h2>
+  <p class="lead"><span data-lang-en>Areas of environmental engineering where I want to grow during a summer 2027 internship, and what I can contribute from day one.</span><span data-lang-es>Áreas de la ingeniería ambiental en las que busco desarrollarme durante una práctica en el verano de 2027, y los aportes que puedo ofrecer desde el inicio.</span></p>
+  <div class="ints">
+    <div class="int"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.5 4.2 6 7.4 6 10.5A6 6 0 0 1 6 13.5C6 10.4 8.5 7.2 12 3z"/></svg></div><h3><span data-lang-en>Water &amp; Wastewater Treatment</span><span data-lang-es>Tratamiento de agua y aguas residuales</span></h3><p><span data-lang-en>Process modeling, disinfection and dosing control, treatment plant optimization and water quality sampling.</span><span data-lang-es>Modelación de procesos, desinfección y control de dosificación, optimización de plantas de tratamiento y muestreo de calidad del agua.</span></p></div>
+    <div class="int"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h11a3 3 0 1 0-3-3"/><path d="M3 13h15a3 3 0 1 1-3 3"/><path d="M5 17h6"/></svg></div><h3><span data-lang-en>Air Quality &amp; Emissions</span><span data-lang-es>Calidad del aire y emisiones</span></h3><p><span data-lang-en>Air quality data analysis, emissions estimates, dispersion modeling and permitting support for industrial clients.</span><span data-lang-es>Análisis de datos de calidad del aire, estimación de emisiones, modelación de dispersión y apoyo en permisos ambientales para el sector industrial.</span></p></div>
+    <div class="int"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2"/><path d="M2 17c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2"/></svg></div><h3><span data-lang-en>Coastal &amp; Water Resources</span><span data-lang-es>Recursos hídricos y zonas costeras</span></h3><p><span data-lang-en>Shoreline change, stormwater and flood risk, and climate resilience for coastal and Caribbean communities.</span><span data-lang-es>Cambio de la línea de costa, drenaje pluvial y riesgo de inundación, y resiliencia climática para comunidades costeras y del Caribe.</span></p></div>
+    <div class="int"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3><span data-lang-en>Environmental Data &amp; GIS</span><span data-lang-es>Datos ambientales y SIG</span></h3><p><span data-lang-en>Python and GIS tools that turn monitoring data into clear maps, dashboards and decisions.</span><span data-lang-es>Herramientas en Python y SIG que convierten datos de monitoreo en mapas, tableros y decisiones claras.</span></p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="skills"><div class="wrap">
+  <p class="sec-k">04</p><h2><span data-lang-en>Skills</span><span data-lang-es>Habilidades</span></h2>
   <div class="skills" style="margin-top:20px">
     <div class="card"><h3><span data-lang-en>Programming &amp; modeling</span><span data-lang-es>Programación y modelado</span></h3><p>Python (NumPy, Matplotlib), JavaScript/HTML, ODE modeling, RK4, PI control</p></div>
     <div class="card"><h3><span data-lang-en>GIS &amp; data</span><span data-lang-es>SIG y datos</span></h3><p>ArcGIS StoryMaps, Google Earth Pro, DSAS, ERA5, IDEAM data, statistics</p></div>
