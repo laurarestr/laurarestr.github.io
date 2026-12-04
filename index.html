@@ -60,7 +60,7 @@ h2{font:700 36px/1.1 "Barlow Condensed",sans-serif;margin:0 0 8px;color:var(--se
 .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 18px}
 .num{background:var(--panel);border-radius:10px;padding:10px 12px}
 .num b{display:block;font:700 24px/1.1 "Barlow Condensed",sans-serif;color:var(--sea)}
-.num span{font-size:13px;color:var(--mute);line-height:1.35;display:block}
+.num>span{font-size:13px;color:var(--mute);line-height:1.35;display:block}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
 .tags span{font-size:12px;font-weight:600;background:#e3f1f2;color:var(--sea);padding:3px 9px;border-radius:999px}
 .cite{font-size:13px;color:var(--mute);margin:12px 0 0}
@@ -107,6 +107,8 @@ header.hero{position:relative;overflow:hidden;background:url("data:image/svg+xml
 .proj.rev .pimg{box-shadow:-12px 12px 0 var(--sand)}
 footer{position:relative}
 @media(max-width:860px){.hero .grid{grid-template-columns:1fr}.photo{order:-1;width:min(260px,70vw)}.photo .badge{left:-10px}}
+.seek{display:inline-flex;align-items:center;gap:8px;background:rgba(230,210,154,.15);border:1px solid rgba(230,210,154,.55);color:var(--sand);border-radius:999px;padding:6px 14px;font:600 14px Inter,sans-serif;margin:0 0 16px}
+.seek .dot{width:8px;height:8px;border-radius:50%;background:#3fbf7f;box-shadow:0 0 0 4px rgba(63,191,127,.25)}
 </style>
 </head>
 <body>
@@ -114,7 +116,6 @@ footer{position:relative}
 <nav><div class="wrap">
   <a class="brand" href="#top">Laura Restrepo</a>
   <a class="l" href="#projects"><span data-lang-en>Projects</span><span data-lang-es>Proyectos</span></a>
-  <a class="l" href="#experience"><span data-lang-en>Experience</span><span data-lang-es>Experiencia</span></a>
   <a class="l" href="#contact"><span data-lang-en>Contact</span><span data-lang-es>Contacto</span></a>
   <div class="lang" role="group" aria-label="Language / Idioma">
     <button type="button" id="b-en" class="on" aria-pressed="true">EN</button>
@@ -127,19 +128,20 @@ footer{position:relative}
   <p class="hello"><span data-lang-en>Hi, I'm</span><span data-lang-es>Hola, soy</span></p>
   <h1>Laura Restrepo Cabarcas</h1>
   <p class="coords">Barranquilla · 10.96°N 74.80°W</p>
-  <p class="tag"><span data-lang-en>Environmental engineering student turning environmental data into tools people can use.</span><span data-lang-es>Estudiante de Ingeniería Ambiental que convierte datos ambientales en herramientas útiles.</span></p>
-  <p class="sub"><span data-lang-en>Universidad de la Costa (CUC) · Air quality, drinking-water treatment and coastal erosion · Python, GIS and simulation · Bilingual English/Spanish</span><span data-lang-es>Universidad de la Costa (CUC) · Calidad del aire, tratamiento de agua potable y erosión costera · Python, SIG y simulación · Bilingüe inglés/español</span></p>
+  <p class="seek"><span class="dot"></span><span data-lang-en>Seeking a summer 2027 internship</span><span data-lang-es>En búsqueda de práctica profesional · verano 2027</span></p>
+  <p class="tag"><span data-lang-en>Environmental engineering student turning environmental data into tools people can use.</span><span data-lang-es>Estudiante de Ingeniería Ambiental enfocada en transformar datos ambientales en herramientas de análisis y apoyo a la toma de decisiones.</span></p>
+  <p class="sub"><span data-lang-en>Universidad de la Costa (CUC) · Air quality, drinking-water treatment and coastal erosion · Python, GIS and simulation · Bilingual English/Spanish</span><span data-lang-es>Universidad de la Costa (CUC) · Calidad del aire, potabilización del agua y dinámica costera · Python, SIG y modelación · Bilingüe (español/inglés)</span></p>
   <div class="btns">
     <a class="btn p" href="#projects"><span data-lang-en>See projects</span><span data-lang-es>Ver proyectos</span></a>
     <a class="btn o" href="https://github.com/laurarestr">GitHub</a>
     <a class="btn o" href="https://www.linkedin.com/in/laurarestr/">LinkedIn</a>
-    <a class="btn o" href="mailto:laurestr29@gmail.com"><span data-lang-en>Email me</span><span data-lang-es>Escríbeme</span></a>
+    <a class="btn o" href="mailto:laurestr29@gmail.com"><span data-lang-en>Email me</span><span data-lang-es>Contacto</span></a>
   </div>
   </div>
   <div class="photo">
     <div class="back"></div>
     <div class="frame"><img src="img/laura.jpg" alt="Laura Restrepo Cabarcas"></div>
-    <div class="badge"><b>3</b><span data-lang-en>research projects</span><span data-lang-es>proyectos de investigación</span></div>
+    <div class="badge"><b>3</b><span data-lang-en>research projects</span><span data-lang-es>proyectos de investigación aplicada</span></div>
   </div>
 </div>
 <div class="waves" aria-hidden="true">
@@ -151,38 +153,38 @@ footer{position:relative}
   <div>
     <p class="sec-k">01</p><h2><span data-lang-en>About</span><span data-lang-es>Sobre mí</span></h2>
     <p data-lang-en>I study environmental engineering at Universidad de la Costa (CUC) in Barranquilla, Colombia, and expect to graduate in December 2028. I like problems where data, models and the real world meet: how heat and weather shape the air a city breathes, how a treatment plant keeps chlorine safe when river flow changes, and how a coastline loses and gains sand over a century.</p>
-    <p data-lang-es>Estudio Ingeniería Ambiental en la Universidad de la Costa (CUC) en Barranquilla, Colombia, y espero graduarme en diciembre de 2028. Me interesan los problemas donde se encuentran los datos, los modelos y el mundo real: cómo el calor y el clima afectan el aire de una ciudad, cómo una planta de tratamiento mantiene el cloro en rango seguro cuando cambia el caudal del río, y cómo una costa pierde y gana arena a lo largo de un siglo.</p>
+    <p data-lang-es>Soy estudiante de Ingeniería Ambiental en la Universidad de la Costa (CUC), en Barranquilla, Colombia, con grado previsto para diciembre de 2028. Mi interés se centra en los problemas donde convergen los datos, la modelación y los procesos reales: la influencia de la temperatura y las condiciones meteorológicas en la calidad del aire urbano, el control del cloro residual en plantas de potabilización ante variaciones de caudal y la evolución de la línea de costa a lo largo de décadas.</p>
     <p data-lang-en>Alongside my studies, I work remotely from Barranquilla for a U.S. freight company, where I validate automation tools and write procedures others rely on. I also lived and worked in Vancouver, Canada, from 2023 to 2026.</p>
-    <p data-lang-es>Además de estudiar, trabajo de forma remota desde Barranquilla para una empresa de transporte de carga de EE. UU., donde valido herramientas de automatización y escribo procedimientos que usa el equipo. También viví y trabajé en Vancouver, Canadá, entre 2023 y 2026.</p>
+    <p data-lang-es>Paralelamente a mis estudios, me desempeño de forma remota desde Barranquilla en una empresa de transporte de carga de Estados Unidos, donde valido herramientas de automatización y elaboro procedimientos operativos. Entre 2023 y 2026 viví y trabajé en Vancouver, Canadá, en entornos de habla inglesa.</p>
   </div>
   <div class="facts">
-    <div class="fact"><b>4.18 / 5.0</b><span data-lang-en>GPA, Colombian scale</span><span data-lang-es>Promedio acumulado</span></div>
-    <div class="fact"><b>3</b><span data-lang-en>research articles with code and live simulations</span><span data-lang-es>artículos con código y simulaciones en vivo</span></div>
-    <div class="fact"><b>EN · ES</b><span data-lang-en>Fully bilingual</span><span data-lang-es>Totalmente bilingüe</span></div>
+    <div class="fact"><b><span data-lang-en>4.18 / 5.0</span><span data-lang-es>4,18 / 5,0</span></b><span data-lang-en>GPA, Colombian scale</span><span data-lang-es>Promedio académico acumulado</span></div>
+    <div class="fact"><b>3</b><span data-lang-en>research articles with code and live simulations</span><span data-lang-es>artículos con código abierto y simulaciones interactivas</span></div>
+    <div class="fact"><b>EN · ES</b><span data-lang-en>Fully bilingual</span><span data-lang-es>Dominio bilingüe</span></div>
   </div>
 </div></section>
 
 <section class="alt" id="projects"><div class="wrap">
   <p class="sec-k">02</p><h2><span data-lang-en>Projects &amp; research</span><span data-lang-es>Proyectos e investigación</span></h2>
-  <p class="lead"><span data-lang-en>Each project comes with its full article (PDF), its code on GitHub and, where it applies, a live simulation you can try in your browser.</span><span data-lang-es>Cada proyecto incluye su artículo completo (PDF), su código en GitHub y, cuando aplica, una simulación en vivo que puedes probar en el navegador.</span></p>
+  <p class="lead"><span data-lang-en>Each project comes with its full article (PDF), its code on GitHub and, where it applies, a live simulation you can try in your browser.</span><span data-lang-es>Cada proyecto incluye el artículo completo en PDF, el código fuente en GitHub y, cuando corresponde, una simulación interactiva disponible en línea.</span></p>
 
   <article class="proj">
     <div class="pimg"><img src="img/chlorine.jpg" alt="Chlorine tank simulator showing two tank zones, pump and live readouts" loading="lazy"></div>
     <div>
-      <p class="pnum">01</p><p class="kicker"><span data-lang-en>Drinking-water treatment</span><span data-lang-es>Tratamiento de agua potable</span></p>
-      <h3><span data-lang-en>Flow-adaptive chlorine dosing in a contact tank</span><span data-lang-es>Dosificación de cloro adaptada al caudal en un tanque de contacto</span></h3>
-      <p class="meta"><span data-lang-en>Lead author and simulation developer · 4-person team · Differential Equations, CUC · 2026</span><span data-lang-es>Autora principal y desarrolladora de la simulación · equipo de 4 · Ecuaciones Diferenciales, CUC · 2026</span></p>
+      <p class="pnum">01</p><p class="kicker"><span data-lang-en>Drinking-water treatment</span><span data-lang-es>Potabilización del agua</span></p>
+      <h3><span data-lang-en>Flow-adaptive chlorine dosing in a contact tank</span><span data-lang-es>Dosificación de cloro adaptativa al caudal en un tanque de contacto</span></h3>
+      <p class="meta"><span data-lang-en>Lead author and simulation developer · 4-person team · Differential Equations, CUC · 2026</span><span data-lang-es>Autora de correspondencia y desarrolladora de la simulación · equipo de cuatro integrantes · Ecuaciones Diferenciales, CUC · 2026</span></p>
       <p data-lang-en>Residual chlorine drifts out of the safe range when raw-water flow changes and the dosing pump runs at a fixed rate. I modeled a 1.0 m³/s module of a Triple A plant in Barranquilla with a two-zone mass balance, solved analytically and with fourth-order Runge-Kutta, and compared a fixed pump with flow-based feed-forward + PI control.</p>
-      <p data-lang-es>El cloro residual se sale del rango seguro cuando cambia el caudal de agua cruda y la bomba trabaja a tasa fija. Modelé un módulo de 1,0 m³/s de una planta de Triple A en Barranquilla con un balance de masa de dos zonas, resuelto analíticamente y con Runge-Kutta de cuarto orden, y comparé una bomba fija con control anticipativo por caudal más corrección PI.</p>
+      <p data-lang-es>Cuando el caudal de agua cruda varía y la bomba dosificadora opera a tasa fija, el cloro residual sale del rango seguro. Se modeló un módulo de 1,0 m³/s de una planta de Triple A en Barranquilla mediante un balance de masa de dos zonas, resuelto analíticamente y por el método de Runge-Kutta de cuarto orden, y se comparó la operación con bomba fija frente a un control anticipativo por caudal con corrección PI.</p>
       <div class="nums">
-        <div class="num"><b>1.000 mg/L</b><span data-lang-en>held by PI control after a 30% flow surge (fixed pump: 0.804)</span><span data-lang-es>mantenido con control PI tras un aumento de caudal del 30% (bomba fija: 0,804)</span></div>
-        <div class="num"><b>76 → 0 min</b><span data-lang-en>in the alert zone on a heavy-rain day</span><span data-lang-es>en zona de alerta en un día de lluvia intensa</span></div>
-        <div class="num"><b>&lt;10⁻¹¹ mg/L</b><span data-lang-en>RK4 error vs. the analytical solution</span><span data-lang-es>error de RK4 frente a la solución analítica</span></div>
+        <div class="num"><b><span data-lang-en>1.000 mg/L</span><span data-lang-es>1,000 mg/L</span></b><span data-lang-en>held by PI control after a 30% flow surge (fixed pump: 0.804)</span><span data-lang-es>mantenidos con control PI ante un aumento de caudal del 30 % (bomba fija: 0,804)</span></div>
+        <div class="num"><b>76 → 0 min</b><span data-lang-en>in the alert zone on a heavy-rain day</span><span data-lang-es>en zona de alerta durante un día de lluvia intensa</span></div>
+        <div class="num"><b>&lt;10⁻¹¹ mg/L</b><span data-lang-en>RK4 error vs. the analytical solution</span><span data-lang-es>diferencia entre RK4 y la solución analítica</span></div>
       </div>
       <div class="tags"><span>Python</span><span>NumPy</span><span>ODE</span><span>RK4</span><span>PI control</span><span>JavaScript</span></div>
       <div class="btns">
-        <a class="btn s" href="https://laurarestr.github.io/chlorine-dosing-model/"><span data-lang-en>Try the live simulator</span><span data-lang-es>Probar el simulador</span></a>
-        <a class="btn g" href="papers/Chlorine_Dosing_ODE_Model.pdf"><span data-lang-en>Read the article (PDF)</span><span data-lang-es>Leer el artículo (PDF)</span></a>
+        <a class="btn s" href="https://laurarestr.github.io/chlorine-dosing-model/"><span data-lang-en>Try the live simulator</span><span data-lang-es>Abrir el simulador</span></a>
+        <a class="btn g" href="papers/Chlorine_Dosing_ODE_Model.pdf"><span data-lang-en>Read the article (PDF)</span><span data-lang-es>Consultar el artículo (PDF)</span></a>
         <a class="btn g" href="https://github.com/laurarestr/chlorine-dosing-model"><span data-lang-en>Code</span><span data-lang-es>Código</span></a>
       </div>
       <p class="cite">Restrepo, L., Ospino, E., Medina, K., &amp; Polanco, S. (2026). <i>Flow-adaptive chlorine dosing in a drinking-water contact tank: An ODE model and interactive simulation.</i> Universidad de la Costa.</p>
@@ -196,15 +198,15 @@ footer{position:relative}
       <h3><span data-lang-en>AIR-BAQ: PM2.5 exposure risk in Barranquilla</span><span data-lang-es>AIR-BAQ: riesgo de exposición a PM2.5 en Barranquilla</span></h3>
       <p class="meta"><span data-lang-en>Author and developer · Algorithms &amp; Programming, CUC · 2026</span><span data-lang-es>Autora y desarrolladora · Algoritmo y Programación, CUC · 2026</span></p>
       <p data-lang-en>An open, rule-based Python tool that combines daily PM2.5 from three public monitoring stations (SISAIRE–IDEAM) with ERA5 reanalysis weather to classify each day by air quality index, dispersion conditions and exposure risk, and to recommend dust-control measures for construction sites.</p>
-      <p data-lang-es>Herramienta abierta en Python basada en reglas que combina el PM2.5 diario de tres estaciones públicas (SISAIRE–IDEAM) con datos meteorológicos ERA5 para clasificar cada día según el índice de calidad del aire, las condiciones de dispersión y el riesgo de exposición, y recomendar medidas de control de polvo en obras.</p>
+      <p data-lang-es>Herramienta de código abierto en Python, basada en reglas, que integra el PM2.5 diario de tres estaciones públicas de monitoreo (SISAIRE–IDEAM) con datos meteorológicos del reanálisis ERA5 para clasificar cada día según el índice de calidad del aire, las condiciones de dispersión y el nivel de riesgo de exposición, y formular recomendaciones de control de material particulado en obras de construcción.</p>
       <div class="nums">
-        <div class="num"><b>36% vs 1.7%</b><span data-lang-en>of 3,219 station-days above the WHO guideline vs. the Colombian limit</span><span data-lang-es>de 3.219 días-estación por encima de la guía de la OMS frente al límite colombiano</span></div>
-        <div class="num"><b>0.618</b><span data-lang-en>exceedance probability on days above 33 °C (vs. 0.233 at ≤31 °C)</span><span data-lang-es>probabilidad de excedencia en días sobre 33 °C (frente a 0,233 a ≤31 °C)</span></div>
-        <div class="num"><b>V = 0.34</b><span data-lang-en>station was the strongest factor (chi-square, Cramér's V)</span><span data-lang-es>la estación fue el factor más fuerte (chi-cuadrado, V de Cramér)</span></div>
+        <div class="num"><b><span data-lang-en>36% vs 1.7%</span><span data-lang-es>36 % vs. 1,7 %</span></b><span data-lang-en>of 3,219 station-days above the WHO guideline vs. the Colombian limit</span><span data-lang-es>de 3.219 días-estación superaron la guía de la OMS, frente al límite normativo colombiano</span></div>
+        <div class="num"><b><span data-lang-en>0.618</span><span data-lang-es>0,618</span></b><span data-lang-en>exceedance probability on days above 33 °C (vs. 0.233 at ≤31 °C)</span><span data-lang-es>probabilidad de excedencia en días con temperatura máxima superior a 33 °C (frente a 0,233 con ≤31 °C)</span></div>
+        <div class="num"><b><span data-lang-en>V = 0.34</span><span data-lang-es>V = 0,34</span></b><span data-lang-en>station was the strongest factor (chi-square, Cramér's V)</span><span data-lang-es>la estación de monitoreo fue el factor de mayor asociación (prueba chi-cuadrado, V de Cramér)</span></div>
       </div>
       <div class="tags"><span>Python</span><span>ERA5</span><span>IDEAM</span><span>Statistics</span><span>Chi-square</span></div>
       <div class="btns">
-        <a class="btn g" href="papers/AIR-BAQ_PM25_Barranquilla.pdf"><span data-lang-en>Read the article (PDF)</span><span data-lang-es>Leer el artículo (PDF)</span></a>
+        <a class="btn g" href="papers/AIR-BAQ_PM25_Barranquilla.pdf"><span data-lang-en>Read the article (PDF)</span><span data-lang-es>Consultar el artículo (PDF)</span></a>
         <a class="btn g" href="https://github.com/laurarestr/air-baq"><span data-lang-en>Code &amp; data</span><span data-lang-es>Código y datos</span></a>
       </div>
       <p class="cite">Restrepo, L. (2026). <i>AIR-BAQ: A rule-based Python tool for classifying daily PM2.5 exposure risk in Barranquilla, Colombia (2019–2025).</i> Universidad de la Costa.</p>
@@ -214,20 +216,20 @@ footer{position:relative}
   <article class="proj">
     <div class="pimg"><img src="img/coast.jpg" alt="Schematic map of the Atlántico coast in 2024 showing land lost since 1880, groins, the Puerto Velero spit and the longshore current" loading="lazy"></div>
     <div>
-      <p class="pnum">03</p><p class="kicker"><span data-lang-en>Coastal erosion · GIS</span><span data-lang-es>Erosión costera · SIG</span></p>
-      <h3><span data-lang-en>Erosion, accretion and extreme events on the Puerto Colombia coast</span><span data-lang-es>Erosión, acreción y eventos extremos en la costa de Puerto Colombia</span></h3>
-      <p class="meta"><span data-lang-en>Corresponding author and simulation developer · 5-person team · Cartography &amp; GIS, CUC · 2026</span><span data-lang-es>Autora de correspondencia y desarrolladora de la simulación · equipo de 5 · Cartografía y SIG, CUC · 2026</span></p>
+      <p class="pnum">03</p><p class="kicker"><span data-lang-en>Coastal erosion · GIS</span><span data-lang-es>Dinámica costera · SIG</span></p>
+      <h3><span data-lang-en>Erosion, accretion and extreme events on the Puerto Colombia coast</span><span data-lang-es>Erosión, acreción y eventos extremos en el frente costero de Puerto Colombia</span></h3>
+      <p class="meta"><span data-lang-en>Corresponding author and simulation developer · 5-person team · Cartography &amp; GIS, CUC · 2026</span><span data-lang-es>Autora de correspondencia y desarrolladora de la simulación · equipo de cinco integrantes · Cartografía y SIG, CUC · 2026</span></p>
       <p data-lang-en>Since the Bocas de Ceniza jetties cut off the Magdalena River's sand, the coast west of Barranquilla has been redistributing sand: the north erodes and the Puerto Velero spit grows. Our team combined 8 studies, INVEMAR erosion data and historical imagery in an ArcGIS StoryMap, and I built an interactive simulation that redraws the shoreline from 1880 to 2050.</p>
-      <p data-lang-es>Desde que los tajamares de Bocas de Ceniza cortaron la arena del río Magdalena, la costa al occidente de Barranquilla redistribuye su arena: el norte se erosiona y la espiga de Puerto Velero crece. Integramos 8 estudios, datos de erosión del INVEMAR e imágenes históricas en un StoryMap de ArcGIS, y desarrollé una simulación interactiva que redibuja la línea de costa de 1880 a 2050.</p>
+      <p data-lang-es>Desde la construcción de los tajamares de Bocas de Ceniza, que interrumpieron el aporte de sedimentos del río Magdalena, la costa al occidente de Barranquilla redistribuye su arena: el sector norte se erosiona mientras la espiga de Puerto Velero avanza. El equipo integró ocho estudios científicos, datos de erosión del INVEMAR e imágenes históricas en un StoryMap de ArcGIS, y desarrollé una simulación interactiva que reconstruye la línea de costa entre 1880 y 2050.</p>
       <div class="nums">
-        <div class="num"><b>~3,336 ha</b><span data-lang-en>of land lost west of the jetties since 1935</span><span data-lang-es>de tierra perdida al occidente de los tajamares desde 1935</span></div>
-        <div class="num"><b>−73%</b><span data-lang-en>Balboa lagoon, 281.5 ha (1985) → 74.8 ha (2024)</span><span data-lang-es>ciénaga de Balboa, 281,5 ha (1985) → 74,8 ha (2024)</span></div>
-        <div class="num"><b>19</b><span data-lang-en>groins since 2004: local gains, erosion shifted downdrift</span><span data-lang-es>espolones desde 2004: ganan arena local, trasladan la erosión</span></div>
+        <div class="num"><b><span data-lang-en>~3,336 ha</span><span data-lang-es>~3.336 ha</span></b><span data-lang-en>of land lost west of the jetties since 1935</span><span data-lang-es>de territorio perdido al occidente de los tajamares desde 1935</span></div>
+        <div class="num"><b><span data-lang-en>−73%</span><span data-lang-es>−73 %</span></b><span data-lang-en>Balboa lagoon, 281.5 ha (1985) → 74.8 ha (2024)</span><span data-lang-es>ciénaga de Balboa, 281,5 ha (1985) → 74,8 ha (2024)</span></div>
+        <div class="num"><b>19</b><span data-lang-en>groins since 2004: local gains, erosion shifted downdrift</span><span data-lang-es>espolones construidos desde 2004: retienen arena localmente y trasladan la erosión aguas abajo</span></div>
       </div>
       <div class="tags"><span>ArcGIS StoryMaps</span><span>DSAS</span><span>Google Earth Pro</span><span>JavaScript</span><span>SVG</span></div>
       <div class="btns">
-        <a class="btn s" href="https://laurarestr.github.io/puerto-colombia-coast/"><span data-lang-en>Try the live simulation</span><span data-lang-es>Probar la simulación</span></a>
-        <a class="btn g" href="papers/Puerto_Colombia_Coastal_Front.pdf"><span data-lang-en>Read the article (PDF)</span><span data-lang-es>Leer el artículo (PDF)</span></a>
+        <a class="btn s" href="https://laurarestr.github.io/puerto-colombia-coast/"><span data-lang-en>Try the live simulation</span><span data-lang-es>Abrir la simulación</span></a>
+        <a class="btn g" href="papers/Puerto_Colombia_Coastal_Front.pdf"><span data-lang-en>Read the article (PDF)</span><span data-lang-es>Consultar el artículo (PDF)</span></a>
         <a class="btn g" href="https://storymaps.arcgis.com/stories/f26a6f23ab644cb98d2d9a98b44663bf">StoryMap</a>
         <a class="btn g" href="https://github.com/laurarestr/puerto-colombia-coast"><span data-lang-en>Code</span><span data-lang-es>Código</span></a>
       </div>
@@ -236,38 +238,25 @@ footer{position:relative}
   </article>
 </div></section>
 
-<section id="experience"><div class="wrap">
-  <p class="sec-k">03</p><h2><span data-lang-en>Experience</span><span data-lang-es>Experiencia</span></h2>
-  <p class="lead"><span data-lang-en>Professional work that built my data, documentation and teamwork skills.</span><span data-lang-es>Experiencia profesional que fortaleció mis habilidades en datos, documentación y trabajo en equipo.</span></p>
-  <div class="xp">
-    <div class="card">
-      <h3><span data-lang-en>Accounts Receivable Specialist</span><span data-lang-es>Especialista de Cuentas por Cobrar</span></h3>
-      <p class="meta"><span data-lang-en>ARL Network (U.S. freight company) via Mysavant.AI · Remote, Barranquilla, Colombia · Aug 2026 – present</span><span data-lang-es>ARL Network (empresa de carga de EE. UU.) vía Mysavant.AI · Remoto, Barranquilla, Colombia · ago 2026 – actual</span></p>
-      <ul data-lang-en><li>Reconcile payments and resolve billing discrepancies across large datasets.</li><li>Test and validate automation tools and write SOPs the team relies on.</li><li>Presented results to company executives with an automation team.</li></ul>
-      <ul data-lang-es><li>Concilio pagos y resuelvo diferencias de facturación en grandes volúmenes de datos.</li><li>Pruebo y valido herramientas de automatización y redacto procedimientos para el equipo.</li><li>Presenté resultados a directivos de la empresa con un equipo de automatización.</li></ul>
-    </div>
-  </div>
-</div></section>
-
-<section class="alt" id="skills"><div class="wrap">
-  <p class="sec-k">04</p><h2><span data-lang-en>Skills</span><span data-lang-es>Habilidades</span></h2>
+<section id="skills"><div class="wrap">
+  <p class="sec-k">03</p><h2><span data-lang-en>Skills</span><span data-lang-es>Habilidades</span></h2>
   <div class="skills" style="margin-top:20px">
     <div class="card"><h3><span data-lang-en>Programming &amp; modeling</span><span data-lang-es>Programación y modelado</span></h3><p>Python (NumPy, Matplotlib), JavaScript/HTML, ODE modeling, RK4, PI control</p></div>
     <div class="card"><h3><span data-lang-en>GIS &amp; data</span><span data-lang-es>SIG y datos</span></h3><p>ArcGIS StoryMaps, Google Earth Pro, DSAS, ERA5, IDEAM data, statistics</p></div>
-    <div class="card"><h3><span data-lang-en>Environmental</span><span data-lang-es>Ambiental</span></h3><p><span data-lang-en>Air quality (PM2.5, WHO/Colombian standards), water disinfection, coastal processes</span><span data-lang-es>Calidad del aire (PM2.5, normas OMS/colombianas), desinfección de agua, procesos costeros</span></p></div>
-    <div class="card"><h3><span data-lang-en>Work &amp; languages</span><span data-lang-es>Trabajo e idiomas</span></h3><p><span data-lang-en>Excel, data reconciliation, SOP writing · Spanish (native), English (fluent)</span><span data-lang-es>Excel, conciliación de datos, redacción de procedimientos · español (nativo), inglés (fluido)</span></p></div>
+    <div class="card"><h3><span data-lang-en>Environmental</span><span data-lang-es>Ambiental</span></h3><p><span data-lang-en>Air quality (PM2.5, WHO/Colombian standards), water disinfection, coastal processes</span><span data-lang-es>Calidad del aire (PM2.5, guías de la OMS y normativa colombiana), desinfección del agua y procesos costeros</span></p></div>
+    <div class="card"><h3><span data-lang-en>Work &amp; languages</span><span data-lang-es>Competencias e idiomas</span></h3><p><span data-lang-en>Excel, data reconciliation, SOP writing · Spanish (native), English (fluent)</span><span data-lang-es>Excel, conciliación de datos, documentación de procedimientos · español (lengua materna), inglés (avanzado)</span></p></div>
   </div>
 </div></section>
 
 <footer id="contact"><div class="wrap">
-  <h2><span data-lang-en>Let's talk</span><span data-lang-es>Hablemos</span></h2>
-  <p><span data-lang-en>I'm looking for internships in environmental engineering: water treatment, air quality and coastal management.</span><span data-lang-es>Busco prácticas en ingeniería ambiental: tratamiento de agua, calidad del aire y gestión costera.</span></p>
+  <h2><span data-lang-en>Let's talk</span><span data-lang-es>Contacto</span></h2>
+  <p><span data-lang-en>I'm seeking a summer 2027 internship in environmental engineering: water treatment, air quality or coastal management.</span><span data-lang-es>Busco una práctica profesional en ingeniería ambiental para el verano de 2027, en tratamiento de agua, calidad del aire o gestión costera.</span></p>
   <div class="contact">
     <a class="btn p" href="mailto:laurestr29@gmail.com">laurestr29@gmail.com</a>
     <a class="btn o" href="https://www.linkedin.com/in/laurarestr/">LinkedIn</a>
     <a class="btn o" href="https://github.com/laurarestr">GitHub</a>
   </div>
-  <p class="small">© 2026 Laura Restrepo Cabarcas · <span data-lang-en>Articles were written as course projects at Universidad de la Costa; co-authors are listed in each citation.</span><span data-lang-es>Los artículos se elaboraron como proyectos de curso en la Universidad de la Costa; los coautores aparecen en cada cita.</span></p>
+  <p class="small">© 2026 Laura Restrepo Cabarcas · <span data-lang-en>Articles were written as course projects at Universidad de la Costa; co-authors are listed in each citation.</span><span data-lang-es>Los artículos se desarrollaron como proyectos académicos en la Universidad de la Costa; los coautores se indican en cada referencia.</span></p>
 </div></footer>
 
 <script>
