@@ -10,7 +10,7 @@
 <meta property="og:image" content="https://laurarestr.github.io/img/chlorine.jpg">
 <meta property="og:url" content="https://laurarestr.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Fraunces:ital,opsz,wght@1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#0f1d22;--mute:#4b5d63;--line:#d9e2e4;--bg:#ffffff;--panel:#f2f6f7;--sea:#0d4a5c;--sea2:#0b6e70;--sand:#e6d29a;--coral:#ff6f59}
 *{box-sizing:border-box}
@@ -26,7 +26,7 @@ nav a.l:hover{color:var(--sea2)}
 .lang{border:1px solid var(--line);border-radius:999px;display:flex;overflow:hidden}
 .lang button{border:0;background:none;padding:6px 12px;font:600 13px Inter,sans-serif;cursor:pointer;color:var(--mute)}
 .lang button.on{background:var(--sea);color:#fff}
-header.hero{background:linear-gradient(135deg,#0d4a5c,#0a3746);color:#fff;padding:72px 0 64px}
+header.hero{color:#fff}
 .hero h1{font:700 clamp(40px,6vw,64px)/1 "Barlow Condensed",sans-serif;margin:0 0 10px}
 .hero p.tag{font-size:clamp(18px,2.2vw,22px);margin:0 0 18px;color:#d6eef2;max-width:46ch}
 .hero p.sub{color:#bfe0e6;margin:0 0 26px;max-width:62ch}
@@ -82,6 +82,31 @@ html:not([lang=es]) [data-lang-es]{display:none!important}
 html[lang=es] [data-lang-en]{display:none!important}
 @media(max-width:860px){.about,.proj,.xp{grid-template-columns:1fr}.proj.rev .pimg{order:0}.skills{grid-template-columns:1fr 1fr}nav a.l{display:none}}
 @media(max-width:520px){.nums{grid-template-columns:1fr}.skills{grid-template-columns:1fr}}
+
+header.hero{position:relative;overflow:hidden;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.2'%3E%3Cpath d='M-50 120c90-60 180 40 300-10s220-90 400-20'/%3E%3Cpath d='M-50 170c100-50 190 50 310 0s210-80 390-10'/%3E%3Cpath d='M-50 220c110-40 200 60 320 10s200-70 380 0'/%3E%3Cpath d='M-50 300c80-70 170 30 290-20s240-100 410-30'/%3E%3Cpath d='M-50 360c90-60 190 40 300-10s230-80 400-10'/%3E%3Cpath d='M-50 420c100-50 200 50 310 0s220-70 390 0'/%3E%3Cpath d='M-50 500c90-60 180 40 300-10s220-90 400-20'/%3E%3Ccircle cx='470' cy='140' r='40'/%3E%3Ccircle cx='470' cy='140' r='70'/%3E%3Ccircle cx='120' cy='460' r='30'/%3E%3Ccircle cx='120' cy='460' r='58'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(135deg,#0d4a5c 0%,#0a3746 70%);padding:64px 0 120px}
+.hero .grid{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
+.hero .hello{font:italic 500 22px Fraunces,Georgia,serif;color:var(--sand);margin:0 0 6px}
+.coords{font:600 12px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#7fe0ff;margin:0 0 14px}
+.photo{position:relative;justify-self:center;width:min(360px,80vw)}
+.photo .frame{position:relative;z-index:2;border-radius:200px 200px 18px 18px;overflow:hidden;border:6px solid rgba(255,255,255,.9);box-shadow:0 24px 50px rgba(0,0,0,.35);aspect-ratio:3/4}
+.photo .frame img{display:block;width:100%;height:100%;object-fit:cover}
+.photo .back{position:absolute;z-index:1;inset:28px -24px -24px 24px;border-radius:200px 200px 18px 18px;background:var(--sand)}
+.photo .badge{position:absolute;z-index:3;left:-22px;bottom:34px;background:#fff;color:var(--sea);border-radius:12px;padding:10px 14px;box-shadow:0 10px 24px rgba(0,0,0,.25);font:600 13px/1.3 Inter,sans-serif}
+.photo .badge b{display:block;font:700 20px "Barlow Condensed",sans-serif;color:var(--coral)}
+.waves{position:absolute;left:0;right:0;bottom:-1px;height:90px;pointer-events:none}
+.waves svg{position:absolute;bottom:0;width:200%;height:100%}
+.waves .w1{animation:drift 18s linear infinite}
+.waves .w2{animation:drift 28s linear infinite reverse;opacity:.6}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.waves svg{animation:none!important}}
+.sec-k{display:flex;align-items:center;gap:10px;font:600 13px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin:0 0 6px}
+.sec-k::after{content:"";height:2px;width:48px;background:var(--coral);opacity:.6}
+.proj{position:relative}
+.pnum{font:700 72px/1 "Barlow Condensed",sans-serif;color:transparent;-webkit-text-stroke:1.5px #9fc3ca;margin:0 0 4px}
+.pimg{position:relative;box-shadow:12px 12px 0 var(--sand)}
+.proj.rev .pimg{box-shadow:-12px 12px 0 var(--sand)}
+footer{position:relative}
+@media(max-width:860px){.hero .grid{grid-template-columns:1fr}.photo{order:-1;width:min(260px,70vw)}.photo .badge{left:-10px}}
 </style>
 </head>
 <body>
@@ -97,21 +122,34 @@ html[lang=es] [data-lang-en]{display:none!important}
   </div>
 </div></nav>
 
-<header class="hero" id="top"><div class="wrap">
+<header class="hero" id="top"><div class="wrap grid">
+  <div>
+  <p class="hello"><span data-lang-en>Hi, I'm</span><span data-lang-es>Hola, soy</span></p>
   <h1>Laura Restrepo Cabarcas</h1>
+  <p class="coords">Barranquilla · 10.96°N 74.80°W</p>
   <p class="tag"><span data-lang-en>Environmental engineering student turning environmental data into tools people can use.</span><span data-lang-es>Estudiante de Ingeniería Ambiental que convierte datos ambientales en herramientas útiles.</span></p>
-  <p class="sub"><span data-lang-en>Universidad de la Costa (CUC), Barranquilla, Colombia · Air quality, drinking-water treatment and coastal erosion · Python, GIS and simulation · Bilingual English/Spanish</span><span data-lang-es>Universidad de la Costa (CUC), Barranquilla, Colombia · Calidad del aire, tratamiento de agua potable y erosión costera · Python, SIG y simulación · Bilingüe inglés/español</span></p>
+  <p class="sub"><span data-lang-en>Universidad de la Costa (CUC) · Air quality, drinking-water treatment and coastal erosion · Python, GIS and simulation · Bilingual English/Spanish</span><span data-lang-es>Universidad de la Costa (CUC) · Calidad del aire, tratamiento de agua potable y erosión costera · Python, SIG y simulación · Bilingüe inglés/español</span></p>
   <div class="btns">
     <a class="btn p" href="#projects"><span data-lang-en>See projects</span><span data-lang-es>Ver proyectos</span></a>
     <a class="btn o" href="https://github.com/laurarestr">GitHub</a>
     <a class="btn o" href="https://www.linkedin.com/in/laurarestr/">LinkedIn</a>
     <a class="btn o" href="mailto:laurestr29@gmail.com"><span data-lang-en>Email me</span><span data-lang-es>Escríbeme</span></a>
   </div>
+  </div>
+  <div class="photo">
+    <div class="back"></div>
+    <div class="frame"><img src="img/laura.jpg" alt="Laura Restrepo Cabarcas"></div>
+    <div class="badge"><b>3</b><span data-lang-en>research projects</span><span data-lang-es>proyectos de investigación</span></div>
+  </div>
+</div>
+<div class="waves" aria-hidden="true">
+  <svg class="w2" viewBox="0 0 2880 90" preserveAspectRatio="none"><path d="M0 50 C240 20 480 80 720 50 S1200 20 1440 50 S1920 80 2160 50 S2640 20 2880 50 V90 H0Z" fill="#e6d29a"/></svg>
+  <svg class="w1" viewBox="0 0 2880 90" preserveAspectRatio="none"><path d="M0 60 C240 35 480 85 720 60 S1200 35 1440 60 S1920 85 2160 60 S2640 35 2880 60 V90 H0Z" fill="#ffffff"/></svg>
 </div></header>
 
 <section id="about"><div class="wrap about">
   <div>
-    <h2><span data-lang-en>About</span><span data-lang-es>Sobre mí</span></h2>
+    <p class="sec-k">01</p><h2><span data-lang-en>About</span><span data-lang-es>Sobre mí</span></h2>
     <p data-lang-en>I study environmental engineering at Universidad de la Costa (CUC) in Barranquilla, Colombia, and expect to graduate in December 2028. I like problems where data, models and the real world meet: how heat and weather shape the air a city breathes, how a treatment plant keeps chlorine safe when river flow changes, and how a coastline loses and gains sand over a century.</p>
     <p data-lang-es>Estudio Ingeniería Ambiental en la Universidad de la Costa (CUC) en Barranquilla, Colombia, y espero graduarme en diciembre de 2028. Me interesan los problemas donde se encuentran los datos, los modelos y el mundo real: cómo el calor y el clima afectan el aire de una ciudad, cómo una planta de tratamiento mantiene el cloro en rango seguro cuando cambia el caudal del río, y cómo una costa pierde y gana arena a lo largo de un siglo.</p>
     <p data-lang-en>Alongside my studies, I work remotely from Barranquilla for a U.S. freight company, where I validate automation tools and write procedures others rely on. I also lived and worked in Vancouver, Canada, from 2023 to 2026.</p>
@@ -125,13 +163,13 @@ html[lang=es] [data-lang-en]{display:none!important}
 </div></section>
 
 <section class="alt" id="projects"><div class="wrap">
-  <h2><span data-lang-en>Projects &amp; research</span><span data-lang-es>Proyectos e investigación</span></h2>
+  <p class="sec-k">02</p><h2><span data-lang-en>Projects &amp; research</span><span data-lang-es>Proyectos e investigación</span></h2>
   <p class="lead"><span data-lang-en>Each project comes with its full article (PDF), its code on GitHub and, where it applies, a live simulation you can try in your browser.</span><span data-lang-es>Cada proyecto incluye su artículo completo (PDF), su código en GitHub y, cuando aplica, una simulación en vivo que puedes probar en el navegador.</span></p>
 
   <article class="proj">
     <div class="pimg"><img src="img/chlorine.jpg" alt="Chlorine tank simulator showing two tank zones, pump and live readouts" loading="lazy"></div>
     <div>
-      <p class="kicker"><span data-lang-en>Drinking-water treatment</span><span data-lang-es>Tratamiento de agua potable</span></p>
+      <p class="pnum">01</p><p class="kicker"><span data-lang-en>Drinking-water treatment</span><span data-lang-es>Tratamiento de agua potable</span></p>
       <h3><span data-lang-en>Flow-adaptive chlorine dosing in a contact tank</span><span data-lang-es>Dosificación de cloro adaptada al caudal en un tanque de contacto</span></h3>
       <p class="meta"><span data-lang-en>Lead author and simulation developer · 4-person team · Differential Equations, CUC · 2026</span><span data-lang-es>Autora principal y desarrolladora de la simulación · equipo de 4 · Ecuaciones Diferenciales, CUC · 2026</span></p>
       <p data-lang-en>Residual chlorine drifts out of the safe range when raw-water flow changes and the dosing pump runs at a fixed rate. I modeled a 1.0 m³/s module of a Triple A plant in Barranquilla with a two-zone mass balance, solved analytically and with fourth-order Runge-Kutta, and compared a fixed pump with flow-based feed-forward + PI control.</p>
@@ -154,7 +192,7 @@ html[lang=es] [data-lang-en]{display:none!important}
   <article class="proj rev">
     <div class="pimg fig"><img src="img/airbaq.jpg" alt="Bar chart of the probability of exceeding the WHO PM2.5 guideline by station, temperature, dispersion, rain, wind season and day type" loading="lazy"></div>
     <div>
-      <p class="kicker"><span data-lang-en>Air quality</span><span data-lang-es>Calidad del aire</span></p>
+      <p class="pnum">02</p><p class="kicker"><span data-lang-en>Air quality</span><span data-lang-es>Calidad del aire</span></p>
       <h3><span data-lang-en>AIR-BAQ: PM2.5 exposure risk in Barranquilla</span><span data-lang-es>AIR-BAQ: riesgo de exposición a PM2.5 en Barranquilla</span></h3>
       <p class="meta"><span data-lang-en>Author and developer · Algorithms &amp; Programming, CUC · 2026</span><span data-lang-es>Autora y desarrolladora · Algoritmo y Programación, CUC · 2026</span></p>
       <p data-lang-en>An open, rule-based Python tool that combines daily PM2.5 from three public monitoring stations (SISAIRE–IDEAM) with ERA5 reanalysis weather to classify each day by air quality index, dispersion conditions and exposure risk, and to recommend dust-control measures for construction sites.</p>
@@ -176,7 +214,7 @@ html[lang=es] [data-lang-en]{display:none!important}
   <article class="proj">
     <div class="pimg"><img src="img/coast.jpg" alt="Schematic map of the Atlántico coast in 2024 showing land lost since 1880, groins, the Puerto Velero spit and the longshore current" loading="lazy"></div>
     <div>
-      <p class="kicker"><span data-lang-en>Coastal erosion · GIS</span><span data-lang-es>Erosión costera · SIG</span></p>
+      <p class="pnum">03</p><p class="kicker"><span data-lang-en>Coastal erosion · GIS</span><span data-lang-es>Erosión costera · SIG</span></p>
       <h3><span data-lang-en>Erosion, accretion and extreme events on the Puerto Colombia coast</span><span data-lang-es>Erosión, acreción y eventos extremos en la costa de Puerto Colombia</span></h3>
       <p class="meta"><span data-lang-en>Corresponding author and simulation developer · 5-person team · Cartography &amp; GIS, CUC · 2026</span><span data-lang-es>Autora de correspondencia y desarrolladora de la simulación · equipo de 5 · Cartografía y SIG, CUC · 2026</span></p>
       <p data-lang-en>Since the Bocas de Ceniza jetties cut off the Magdalena River's sand, the coast west of Barranquilla has been redistributing sand: the north erodes and the Puerto Velero spit grows. Our team combined 8 studies, INVEMAR erosion data and historical imagery in an ArcGIS StoryMap, and I built an interactive simulation that redraws the shoreline from 1880 to 2050.</p>
@@ -199,7 +237,7 @@ html[lang=es] [data-lang-en]{display:none!important}
 </div></section>
 
 <section id="experience"><div class="wrap">
-  <h2><span data-lang-en>Experience</span><span data-lang-es>Experiencia</span></h2>
+  <p class="sec-k">03</p><h2><span data-lang-en>Experience</span><span data-lang-es>Experiencia</span></h2>
   <p class="lead"><span data-lang-en>Professional work that built my data, documentation and teamwork skills.</span><span data-lang-es>Experiencia profesional que fortaleció mis habilidades en datos, documentación y trabajo en equipo.</span></p>
   <div class="xp">
     <div class="card">
@@ -212,7 +250,7 @@ html[lang=es] [data-lang-en]{display:none!important}
 </div></section>
 
 <section class="alt" id="skills"><div class="wrap">
-  <h2><span data-lang-en>Skills</span><span data-lang-es>Habilidades</span></h2>
+  <p class="sec-k">04</p><h2><span data-lang-en>Skills</span><span data-lang-es>Habilidades</span></h2>
   <div class="skills" style="margin-top:20px">
     <div class="card"><h3><span data-lang-en>Programming &amp; modeling</span><span data-lang-es>Programación y modelado</span></h3><p>Python (NumPy, Matplotlib), JavaScript/HTML, ODE modeling, RK4, PI control</p></div>
     <div class="card"><h3><span data-lang-en>GIS &amp; data</span><span data-lang-es>SIG y datos</span></h3><p>ArcGIS StoryMaps, Google Earth Pro, DSAS, ERA5, IDEAM data, statistics</p></div>
